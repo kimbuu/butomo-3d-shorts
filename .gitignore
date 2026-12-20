@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+still_frame_ref.json
+out/
+*.mp4
+.DS_Store
+Thumbs.db

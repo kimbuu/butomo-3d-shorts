@@ -1,0 +1,11 @@
+{
+  "name": "butomo",
+  "owner": { "name": "Bủ Tò Mò" },
+  "plugins": [
+    {
+      "name": "butomo-3d-shorts",
+      "source": "./plugins/butomo-3d-shorts",
+      "description": "Dựng Short hoạt hình 3D theo cách kênh Bủ Tò Mò làm, cùng Claude: quy trình 8 bước, câu lệnh mẫu tiếng Việt, chỉ số phong cách đo được, cổng kiểm 37 dòng, mẫu bảng phân cảnh và các bài kiểm tự động."
+    }
+  ]
+}
